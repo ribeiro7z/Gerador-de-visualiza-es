@@ -1,0 +1,1 @@
+"c:/Users/elisi/OneDrive/Desktop/Projeto bot/.venv/Scripts/python.exe" main.py
